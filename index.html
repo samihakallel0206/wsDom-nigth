@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- barre de titre -->
+    <title>Bouton</title>
+    <link
+      rel="shortcut icon"
+      href="https://thumbs.dreamstime.com/b/minus-de-bouton-plus-le-web-7805913.jpg"
+      type="image/x-icon"
+    />
+    <!-- lien css -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- lien fontAwsome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css"
+      integrity="sha512-+4zCK9k+qNFUR5X+cKL9EIR+ZOhtIloNl9GIKS57V1MyNsYpYcUrUeQc9vNfzsWfV28IaLL3i96P9sdNyeRssA=="
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <!-- -------------------Exo1---------------- -->
+    <div class="container">
+      <p class="heading">Counter</p>
+      <p class="counter" id="counter">0</p>
+      <button class="incr" id="incr">
+        <i class="fas fa-plus-circle plus-btn"></i>
+      </button>
+      <button class="decr" id="decr">
+        <i class="fas fa-minus-circle plus-btn"></i>
+      </button>
+    </div>
+    <!-- ---------------Exo2----------------- -->
+    <div class="todo">
+      <form>
+        <label for="task">Rajouter une tache:</label>
+        <input type="text" id="task"  required/>
+        <input type="submit" value="ok" id="ok" />
+      </form>
+      <ul>
+
+      </ul>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
